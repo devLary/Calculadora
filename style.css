@@ -9,7 +9,7 @@ body {
   background: linear-gradient(to top, #3f27c8, #6441aa) no-repeat;
 }
 
-.calculadora {
+.calculator {
   width: 420px;
   height: 620px;
   display: flex;
@@ -22,7 +22,7 @@ body {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
 }
 
-.resultado {
+.display {
   display: flex;
   width: 372px;
   height: 110px;
@@ -31,7 +31,7 @@ body {
   margin-bottom: 24px;
 }
 
-.sessao-botoes {
+.buttons {
   height: 440px;
   width: 372px;
   display: grid;
@@ -39,7 +39,7 @@ body {
   gap: 11px;
 }
 
-.botoes {
+.button {
   background-color: #d9d9d9;
   width: 100%;
   height: 75px;
@@ -47,14 +47,20 @@ body {
   font-weight: 700;
   border: none;
   border-radius: 15px;
+  cursor: pointer;
 }
 
-.botoes.lilas {
+.button:hover {
+  background-color: #2f106d;
+  color: #fff;
+}
+
+.button.lilac {
   background-color: #856bba;
   color: #d9d9d9;
 }
 
-.botoes.roxo {
+.button.purple {
   background-color: #6441aa;
   color: #d9d9d9;
 }
