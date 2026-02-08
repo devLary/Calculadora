@@ -1,3 +1,14 @@
+:root {
+  --bg-dark: #2e2d31;
+  --bg-light: #d9d9d9;
+  --purple: #6441aa;
+  --lilac: #856bba;
+  --hover: #743fdf;
+  --hover2: #4962ee;
+  --radius-cl: 35px;
+  --radius-bt: 15px;
+}
+
 * {
   padding: 0;
   margin: 0;
@@ -7,6 +18,9 @@
 body {
   min-height: 100vh;
   background: linear-gradient(to top, #3f27c8, #6441aa) no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .calculator {
@@ -14,20 +28,19 @@ body {
   height: 620px;
   display: flex;
   flex-direction: column;
-  padding: 24px 24px;
+  padding: 24px;
   justify-content: center;
-  margin: 202px auto;
-  background-color: #2e2d31;
-  border-radius: 35px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  background-color: var(--bg-dark);
+  border-radius: var(--radius-cl);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
 }
 
 .display {
   display: flex;
   width: 372px;
   height: 110px;
-  border-radius: 15px;
-  background-color: #d9d9d9;
+  border-radius: var(--radius-bt);
+  background-color: var(--bg-light);
   margin-bottom: 24px;
 }
 
@@ -40,7 +53,7 @@ body {
 }
 
 .button {
-  background-color: #d9d9d9;
+  background-color: var(--bg-light);
   width: 100%;
   height: 75px;
   font-size: 24px;
@@ -48,19 +61,31 @@ body {
   border: none;
   border-radius: 15px;
   cursor: pointer;
-}
-
-.button:hover {
-  background-color: #2f106d;
-  color: #fff;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
 }
 
 .button.lilac {
-  background-color: #856bba;
-  color: #d9d9d9;
+  background-color: var(--lilac);
+  color: var(--bg-light);
 }
 
 .button.purple {
-  background-color: #6441aa;
-  color: #d9d9d9;
+  background-color: var(--purple);
+  color: var(--bg-light);
+}
+
+.button:hover {
+  background-color: var(--hover);
+  color: #fff;
+}
+
+.button.lilac:hover,
+.button.purple:hover {
+  background-color: var(--hover2);
+}
+
+.button:active {
+  transform: scale(0.96);
 }
